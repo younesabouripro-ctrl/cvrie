@@ -1,0 +1,22 @@
+# Données lourdes 
+data/
+models/
+*.keras
+*.h5
+*.zip
+*.tar.gz
+
+# Environnement virtuel Python
+.venv/
+venv/
+ENV/
+
+# Caches Python et Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Fichiers OS / VS Code
+.DS_Store
+Thumbs.db
+.vscode/

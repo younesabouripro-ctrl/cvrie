@@ -1,0 +1,15 @@
+# Data & Math
+pandas
+numpy
+
+# Traitement d'images
+opencv-python
+pillow
+
+# Deep Learning & Machine Learning
+tensorflow
+scikit-learn
+
+# Visualisation
+matplotlib
+seaborn
